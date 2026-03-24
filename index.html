@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My HTML5 Semantic App</title>
+    <style>
+      /* Reset default margins */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7fa;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      header {
+        background-color: #1e3a8a;
+        color: #fff;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+
+      nav a {
+        color: #fff;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 0 20px;
+      }
+
+      section,
+      article,
+      aside {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      article h2,
+      section h2,
+      aside h3 {
+        color: #1e3a8a;
+        margin-bottom: 10px;
+      }
+
+      figure {
+        margin: 15px 0;
+        text-align: center;
+      }
+
+      figure img {
+        max-width: 100%;
+        border-radius: 10px;
+      }
+
+      figcaption {
+        font-size: 14px;
+        color: #555;
+        margin-top: 5px;
+      }
+
+      details summary {
+        cursor: pointer;
+        font-weight: bold;
+        color: #1e3a8a;
+      }
+
+      audio,
+      video {
+        width: 100%;
+        margin-top: 10px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      mark {
+        background-color: #ffe58f;
+        padding: 2px 4px;
+        border-radius: 4px;
+      }
+
+      footer {
+        background-color: #1e3a8a;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      }
+
+      @media (min-width: 768px) {
+        main {
+          display: grid;
+          grid-template-columns: 2fr 1fr;
+          gap: 20px;
+        }
+
+        aside {
+          margin-top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>My HTML5 App</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Articles</a>
+        <a href="#">Media</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Main Content -->
+      <div>
+        <section>
+          <h2>Introduction</h2>
+          <p>
+            This page demonstrates <mark>HTML5 semantic elements</mark> in a
+            modern, professional layout.
+          </p>
+          <p>Created on <time datetime="2026-02-10">February 10, 2026</time></p>
+        </section>
+
+        <article>
+          <h2>Main Article</h2>
+          <p>
+            The <strong>&lt;article&gt;</strong> element represents independent
+            content.
+          </p>
+
+          <figure>
+            <img src="https://picsum.photos/600/300" alt="Sample Image" />
+            <figcaption>Fig: Example of figure and figcaption</figcaption>
+          </figure>
+
+          <details>
+            <summary>Read More</summary>
+            <p>
+              The <strong>&lt;details&gt;</strong> and
+              <strong>&lt;summary&gt;</strong> elements provide expandable
+              content.
+            </p>
+          </details>
+        </article>
+
+        <section>
+          <h2>Media Section</h2>
+
+          <h3>Audio Example</h3>
+          <audio controls>
+            <source
+              src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+              type="audio/mpeg"
+            />
+            Your browser does not support the audio element.
+          </audio>
+
+          <h3>Video Example</h3>
+          <video controls>
+            <source
+              src="https://www.w3schools.com/html/mov_bbb.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video element.
+          </video>
+        </section>
+      </div>
+
+      <!-- Sidebar -->
+      <aside>
+        <h3>Related Information</h3>
+        <p>
+          The <strong>&lt;aside&gt;</strong> element contains related or extra
+          content, like tips, links, or ads.
+        </p>
+      </aside>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 My HTML5 Semantic App</p>
+    </footer>
+  </body>
+</html>
